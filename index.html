@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Instant Désir — Love Room Jacuzzi · Ferrières-en-Gâtinais</title>
+  <meta name="description" content="Love room privative avec jacuzzi à Ferrières-en-Gâtinais. Lit king size, ambiance tamisée, discrétion totale. Réservez votre moment à deux." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <header id="nav">
+    <!-- Logo centré -->
+    <a href="#" class="nav-logo" aria-label="L'Instant Désir – Accueil">
+      <div class="logo-circle">
+        <span class="logo-top">L'INSTANT</span>
+        <span class="logo-script">Désir</span>
+        <span class="logo-bottom">LOVE ROOM · JACUZZI</span>
+      </div>
+    </a>
+
+    <!-- Liens desktop -->
+    <nav class="nav-links" id="navLinks">
+      <a href="#room">La Love Room</a>
+      <a href="#equipements">Équipements</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#packs">Packs</a>
+      <a href="#resa">Contact</a>
+    </nav>
+
+    <!-- Burger mobile -->
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Overlay menu mobile -->
+  <div class="mob-menu" id="mobMenu">
+    <button class="mob-close" id="mobClose" aria-label="Fermer">✕</button>
+    <nav class="mob-links">
+      <a href="#room">La Love Room</a>
+      <a href="#equipements">Équipements</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#packs">Packs</a>
+      <a href="#resa">Contact &amp; Réservation</a>
+    </nav>
+    <a href="#resa" class="mob-cta">Réserver maintenant</a>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="hero-bg" style="background-image:url('images/hero1.jpg')"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-content">
+      <p class="hero-tag">FERRIÈRES-EN-GÂTINAIS · LOIRET</p>
+      <h1>
+        <span class="hero-num">#1</span>
+        LOVE ROOM<br />L'INSTANT DÉSIR
+      </h1>
+      <div class="hero-bar"></div>
+      <p class="hero-sub">JACUZZI PRIVATIF · AMBIANCE TAMISÉE · 100% CONFIDENTIEL</p>
+      <p class="hero-desc">Une expérience unique entre luxe, intimité et passion.<br />Un lieu entièrement dédié à votre plaisir.</p>
+      <div class="hero-actions">
+        <a href="#resa" class="btn-pill btn-gold">Réserver ma nuit</a>
+        <a href="#room" class="btn-pill btn-outline">Découvrir la love room</a>
+      </div>
+    </div>
+    <!-- Indicateur scroll : chevrons tactiles centrés, séparés du texte -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="hero-scroll-label">Défiler</span>
+      <div class="hero-scroll-chevrons">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ROOM — sections plein écran ═══ -->
+  <div id="room">
+
+    <!-- Slide 1 : La room -->
+    <section class="slide" id="slide1">
+      <div class="slide-bg" style="background-image:url('images/room1.jpg')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content pos-left">
+        <p class="slide-num">#1</p>
+        <h2>LA LOVE ROOM<br />L'INSTANT DÉSIR</h2>
+        <div class="slide-bar"></div>
+        <p class="slide-strap">UN CADRE ÉLÉGANT ET RAFFINÉ</p>
+        <p class="slide-desc">Découvrez une love room pensée dans les moindres détails. Ambiance tamisée, décoration raffinée — chaque instant est une promesse d'évasion.</p>
+        <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+      </div>
+    </section>
+
+    <!-- Slide 2 : Jacuzzi -->
+    <section class="slide" id="slide2">
+      <div class="slide-bg" style="background-image:url('images/jacuzzi1.jpg')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content pos-right">
+        <p class="slide-num">#2</p>
+        <h2>JACUZZI<br />PRIVATIF</h2>
+        <div class="slide-bar"></div>
+        <p class="slide-strap">4 PERSONNES · BULLES & CHALEUR</p>
+        <p class="slide-desc">Plongez dans votre jacuzzi 4 personnes. L'eau chaude, la lumière douce et vous deux. Pour vous réchauffer et faire monter la température.</p>
+        <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+      </div>
+    </section>
+
+    <!-- Slide 3 : Lit king size -->
+    <section class="slide" id="slide3">
+      <div class="slide-bg" style="background-image:url('images/room2.jpg')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content pos-left">
+        <p class="slide-num">#3</p>
+        <h2>LIT KING SIZE<br />&amp; MIROIR</h2>
+        <div class="slide-bar"></div>
+        <p class="slide-strap">MIROIR AU PLAFOND · CONFORT ABSOLU</p>
+        <p class="slide-desc">Un grand lit king size et un miroir au plafond pour une ambiance unique qui libère tous vos sens dans un cadre intime et élégant.</p>
+        <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+      </div>
+    </section>
+
+    <!-- Slide 4 : Ambiance -->
+    <section class="slide slide-center" id="slide4">
+      <div class="slide-bg" style="background-image:url('images/ambiance1.jpg')"></div>
+      <div class="slide-overlay slide-overlay-heavy"></div>
+      <div class="slide-content pos-center">
+        <p class="slide-eyebrow">UNE PARENTHÈSE SENSUELLE</p>
+        <h2 class="quote">"Offrez-lui une surprise<br />qu'elle n'oubliera jamais."</h2>
+        <div class="slide-bar slide-bar-center"></div>
+        <p class="slide-desc">Entre luxe, intimité et passion — une expérience inoubliable au cœur du Loiret. 100% confidentiel. Arrivée autonome.</p>
+        <a href="#resa" class="btn-pill btn-gold">Surprendre mon partenaire</a>
+      </div>
+    </section>
+
+    <!-- Slide 5 : Équipements sensuels -->
+    <section class="slide" id="slide5">
+      <div class="slide-bg" style="background-image:url('images/room3.jpg')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content pos-right">
+        <p class="slide-num">#4</p>
+        <h2>DOUCHE DOUBLE<br />&amp; FAUTEUIL TANTRA</h2>
+        <div class="slide-bar"></div>
+        <p class="slide-strap">SANS LIMITES · LIBERTÉ TOTALE</p>
+        <p class="slide-desc">Grande douche à deux, fauteuil tantra, croix de Saint-André. Un espace pour explorer vos désirs et vivre une nuit. Aucun interdit ❤️🔥</p>
+        <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+      </div>
+    </section>
+
+    <!-- Slide 6 : Confort & Netflix -->
+    <section class="slide" id="slide6">
+      <div class="slide-bg" style="background-image:url('images/room4.jpg')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content pos-left">
+        <p class="slide-num">#5</p>
+        <h2>CONFORT<br />ABSOLU</h2>
+        <div class="slide-bar"></div>
+        <p class="slide-strap">NETFLIX · WI-FI · CAFÉ OFFERT</p>
+        <p class="slide-desc">Netflix, Wi-Fi gratuit, café Senseo et thé offerts, réfrigérateur, micro-onde. Vous arrivez — la magie s'occupe du reste.</p>
+        <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+      </div>
+    </section>
+
+  </div><!-- /room -->
+
+  <!-- ═══ ÉQUIPEMENTS ═══ -->
+  <section id="equipements" class="section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-label">LA LOVE ROOM</p>
+        <h2 class="section-title">TOUT POUR VOTRE PLAISIR</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="eq-grid">
+        <div class="eq-item"><span class="eq-icon">🛁</span><p>Jacuzzi 4 personnes</p></div>
+        <div class="eq-item"><span class="eq-icon">👑</span><p>Lit King Size</p></div>
+        <div class="eq-item"><span class="eq-icon">🪞</span><p>Miroir au plafond</p></div>
+        <div class="eq-item"><span class="eq-icon">🚿</span><p>Douche double</p></div>
+        <div class="eq-item"><span class="eq-icon">🪑</span><p>Fauteuil Tantra</p></div>
+        <div class="eq-item"><span class="eq-icon">✝️</span><p>Croix Saint-André</p></div>
+        <div class="eq-item"><span class="eq-icon">📺</span><p>Netflix &amp; Wi-Fi gratuit</p></div>
+        <div class="eq-item"><span class="eq-icon">☕</span><p>Café &amp; Thé offerts</p></div>
+        <div class="eq-item"><span class="eq-icon">🍽️</span><p>Réfrigérateur &amp; Micro-onde</p></div>
+        <div class="eq-item"><span class="eq-icon">🔒</span><p>Arrivée autonome</p></div>
+        <div class="eq-item"><span class="eq-icon">🌙</span><p>Départ tardif possible</p></div>
+        <div class="eq-item"><span class="eq-icon">📍</span><p>Centre village historique</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TARIFS ═══ -->
+  <section id="tarifs" class="section-black">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-label">DISPONIBILITÉS</p>
+        <h2 class="section-title">NOS TARIFS</h2>
+        <div class="gold-line"></div>
+        <p class="section-sub">Nombre de nuits limité — réservez à l'avance.</p>
+      </div>
+      <div class="tarifs-grid">
+
+        <div class="tarif-card">
+          <div class="tarif-emoji">🌙</div>
+          <p class="tarif-type">NUIT · SEMAINE</p>
+          <p class="tarif-days">Lundi → Jeudi</p>
+          <p class="tarif-hours">17h — 11h</p>
+          <div class="tarif-price">149 €</div>
+          <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+        </div>
+
+        <div class="tarif-card tarif-featured">
+          <div class="tarif-best">⭐ LE PLUS POPULAIRE</div>
+          <div class="tarif-emoji">❤️</div>
+          <p class="tarif-type">NUIT · WEEK-END</p>
+          <p class="tarif-days">Ven · Sam · Dim</p>
+          <p class="tarif-hours">17h — 11h</p>
+          <div class="tarif-price">169 €</div>
+          <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+        </div>
+
+        <div class="tarif-card">
+          <div class="tarif-emoji">☀️</div>
+          <p class="tarif-type">JOURNÉE · SEMAINE</p>
+          <p class="tarif-days">Lundi → Vendredi</p>
+          <p class="tarif-hours">12h — 16h</p>
+          <div class="tarif-price">119 €</div>
+          <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+        </div>
+
+        <div class="tarif-card">
+          <div class="tarif-emoji">🌞</div>
+          <p class="tarif-type">JOURNÉE · WEEK-END</p>
+          <p class="tarif-days">Sam · Dim</p>
+          <p class="tarif-hours">12h — 16h</p>
+          <div class="tarif-price">149 €</div>
+          <a href="#resa" class="btn-pill btn-gold">Réserver</a>
+        </div>
+
+      </div>
+      <p class="tarif-note">* Journée 10h–15h possible sur demande.</p>
+    </div>
+  </section>
+
+  <!-- ═══ PACKS ═══ -->
+  <section id="packs" class="section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-label">SUBLIMEZ VOTRE SÉJOUR</p>
+        <h2 class="section-title">PACKS &amp; EXTRAS</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="packs-grid">
+
+        <div class="pack-card">
+          <div class="pack-icon-wrap">🌹</div>
+          <div class="pack-price-top">25 €</div>
+          <h3>PACK DÉCORATION</h3>
+          <p>Pétales de roses, éclairage doux et ambiance romantique — la scène est prête avant votre arrivée.</p>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-icon-wrap">🥂</div>
+          <div class="pack-price-top">69 €</div>
+          <h3>PACK GOURMAND</h3>
+          <p>Champagne et gourmandises soigneusement sélectionnés pour une soirée pétillante et délicieuse.</p>
+        </div>
+
+        <div class="pack-card pack-premium">
+          <div class="pack-ribbon">🔥 PREMIUM</div>
+          <div class="pack-icon-wrap">💫</div>
+          <div class="pack-price-top pack-price-gold">99 €</div>
+          <h3>EXPÉRIENCE DÉSIR</h3>
+          <p>Mise en scène complète, champagne premium, ambiance immersive et départ tardif inclus.</p>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-icon-wrap">🍾</div>
+          <div class="pack-price-top">39 €</div>
+          <h3>CHAMPAGNE</h3>
+          <p>Une belle bouteille de champagne pour célébrer votre moment à deux dans les bulles.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RÉSERVATION ═══ -->
+  <section id="resa" class="section-black">
+    <div class="resa-wrap">
+
+      <!-- Colonne infos -->
+      <div class="resa-info">
+        <p class="section-label">CONTACT &amp; RÉSERVATION</p>
+        <h2 class="section-title">NOUS CONTACTER</h2>
+        <div class="gold-line"></div>
+
+        <div class="contact-blocks">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              <p>10 Grande Rue<br />45210 Ferrières-en-Gâtinais</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Téléphone</strong>
+              <p><a href="tel:0756947669">07 56 94 76 69</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <strong>Horaires</strong>
+              <p>Nuitée : 17h → 11h<br />Journée : 12h → 16h<br />Spéciale : 10h → 15h sur demande</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🌟</span>
+            <div>
+              <strong>À proximité</strong>
+              <p>Bars, restaurants, boulangeries, fleuriste, pharmacie au pied de la love room.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte Google Maps -->
+        <div style="width: 100%; max-width: 480px; margin-top: 10px; margin-bottom: 8px;">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2666.1953158097987!2d2.788484!3d48.05834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e5cd37e3d1ac2b%3A0xc3f5c9e2b1!2s10%20Grande%20Rue%2C%2045210%20Ferri%C3%A8res-en-G%C3%A2tinais!5e0!3m2!1sfr!2sfr!4v1711652891903!5m2!1sfr!2sfr" 
+          width="100%" height="220" style="border:0; border-radius: 12px; filter: invert(90%) hue-rotate(180deg) grayscale(20%);" 
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte Love Room L'Instant Désir"></iframe>
+        </div>
+
+        <a href="tel:0756947669" class="btn-pill btn-gold btn-full-m">📞 Appeler directement</a>
+      </div>
+
+      <!-- Boutons de réservation (Version 1) -->
+      <div class="resa-v1-wrap">
+        <p class="section-label">RÉSERVATION EN LIGNE</p>
+        <h2 class="section-title">CONCRÉTISER VOTRE SÉJOUR</h2>
+        <div class="gold-line"></div>
+        <p class="resa-v1-desc">
+          Pour vous garantir une disponibilité en temps réel et un paiement 100% sécurisé, 
+          les réservations s'effectuent directement via nos partenaires de confiance.
+        </p>
+        
+        <div class="resa-v1-actions">
+          <a href="https://www.airbnb.fr/rooms/1638868255381257233?adults=2" target="_blank" rel="noopener noreferrer" class="btn-pill btn-gold btn-v1">
+            Réserver sur Airbnb
+          </a>
+          <a href="https://www.booking.com/hotel/fr/instant-desir.fr.html" target="_blank" rel="noopener noreferrer" class="btn-pill btn-outline btn-v1">
+            Réserver sur Booking
+          </a>
+        </div>
+        
+        <div class="resa-v1-note">
+          <p><strong>Vous désirez l'un de nos Packs ?</strong></p>
+          <p>Réservez votre séjour en ligne de manière classique, puis <strong>appelez-nous immédiatement après</strong> pour personnaliser la chambre (Pack Décoration, Gourmand, Désir…) afin de faire de cet instant une véritable surprise.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-wrap">
+      <div class="footer-col">
+        <div class="footer-logo-wrap">
+          <div class="footer-logo-circle">
+            <span class="logo-top">L'INSTANT</span>
+            <span class="logo-script">Désir</span>
+            <span class="logo-bottom">LOVE ROOM</span>
+          </div>
+        </div>
+        <p class="footer-desc">Une parenthèse sensuelle entre luxe, intimité et passion. Au cœur du Loiret.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVIGATION</h4>
+        <ul>
+          <li><a href="#room">La Love Room</a></li>
+          <li><a href="#equipements">Équipements</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#packs">Packs &amp; Extras</a></li>
+          <li><a href="#resa">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <ul>
+          <li>📍 10 Grande Rue<br />45210 Ferrières-en-Gâtinais</li>
+          <li>📞 <a href="tel:0756947669">07 56 94 76 69</a></li>
+          <li>🕐 Nuit : 17h → 11h</li>
+          <li>☀️ Journée : 12h → 16h</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ENGAGEMENTS</h4>
+        <ul>
+          <li>🔒 100% Confidentiel</li>
+          <li>✨ Expérience exclusive</li>
+          <li>🚗 Parking discret</li>
+          <li>❤️ Arrivée autonome</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 L'Instant Désir — Love Room Jacuzzi Ferrières-en-Gâtinais. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="backTop" class="back-top" aria-label="Retour en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
