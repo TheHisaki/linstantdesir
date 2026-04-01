@@ -109,13 +109,13 @@ function parallax() {
 }
 window.addEventListener('scroll', parallax, { passive: true });
 
-// ── Gestion du formulaire de réservation (EmailJS) ──
+// ── Gestion du formulaire de réservation (PHP) ──
 const resaForm = document.getElementById('resaForm');
 const formStatus = document.getElementById('formStatus');
 const btnSubmitResa = document.getElementById('btnSubmitResa');
 
 if (resaForm) {
-  resaForm.addEventListener('submit', function(e) {
+  resaForm.addEventListener('submit', async function(e) {
     e.preventDefault();
     
     // Changement du bouton en mode chargement
@@ -125,22 +125,35 @@ if (resaForm) {
     formStatus.className = "form-status";
     formStatus.style.display = "none";
 
-    // Envoi via EmailJS
-    // TODO: Remplacer "VOTRE_SERVICE_ID" et "VOTRE_TEMPLATE_ID" par tes infos EmailJS
-    emailjs.sendForm('VOTRE_SERVICE_ID', 'VOTRE_TEMPLATE_ID', this)
-      .then(function() {
+    // Récupération des données du formulaire
+    const formData = new FormData(resaForm);
+
+    try {
+      // Envoi via fetch() au script PHP local (XAMPP ou OVH)
+      const response = await fetch('send_mail.php', {
+        method: 'POST',
+        body: formData
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.status === 'success') {
           formStatus.textContent = "Demande envoyée avec succès ! Nous vous recontactons très vite.";
           formStatus.className = "form-status success";
+          formStatus.style.display = "block";
           resaForm.reset();
-      }, function(error) {
-          formStatus.textContent = "Erreur lors de l'envoi. Merci de nous appeler directement.";
-          formStatus.className = "form-status error";
-          console.error("EmailJS Error:", error);
-      })
-      .finally(function() {
-          btnSubmitResa.innerText = originalText;
-          btnSubmitResa.disabled = false;
-      });
+      } else {
+          throw new Error(result.message || "Erreur serveur.");
+      }
+    } catch (error) {
+        formStatus.textContent = "Erreur lors de l'envoi. Merci de nous appeler directement.";
+        formStatus.className = "form-status error";
+        formStatus.style.display = "block";
+        console.error("PHP Mailer Error:", error);
+    } finally {
+        btnSubmitResa.innerText = originalText;
+        btnSubmitResa.disabled = false;
+    }
   });
 }
 

@@ -26,13 +26,23 @@
 
 /* ── Reset ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; font-size: 16px; }
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  /* Force le thème sombre même si le navigateur/OS est en mode clair */
+  color-scheme: dark;
+  background-color: #000000;
+}
 body {
   font-family: var(--ts);
-  background: var(--black);
+  background: var(--black) !important;
+  background-color: #000000 !important;
   color: var(--white);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  /* Empêche iOS Safari de forcer un fond blanc */
+  forced-color-adjust: none;
+  -webkit-forced-color-adjust: none;
 }
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }

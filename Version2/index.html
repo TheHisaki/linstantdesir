@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Force le thème sombre sur iOS/Android -->
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>L'Instant Désir — Love Room Jacuzzi · Ferrières-en-Gâtinais</title>
   <meta name="description" content="Love room privative avec jacuzzi à Ferrières-en-Gâtinais. Lit king size, ambiance tamisée, discrétion totale. Réservez votre moment à deux." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -452,14 +457,7 @@
   <!-- Bouton retour en haut -->
   <button id="backTop" class="back-top" aria-label="Retour en haut">↑</button>
 
-  <!-- Script EmailJS -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  <script type="text/javascript">
-    (function(){
-      // Remplace par ta vraie CLÉ PUBLIQUE EmailJS plus tard
-      emailjs.init("VOTRE_PUBLIC_KEY_EMAILJS");
-    })();
-  </script>
+  <!-- Suppression de EmailJS pour utiliser le script PHP -->
   <script src="script.js"></script>
 </body>
 </html>
